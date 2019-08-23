@@ -27,7 +27,7 @@ Added ZenHub to Google extensions for Project Management
 
 Installed Brackets version 1.14 for Web Development
 
-![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/Brackets.PNG?raw=true)
+![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/Brackets_1.PNG?raw=true)
 
 ## Creatly
 
