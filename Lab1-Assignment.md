@@ -6,5 +6,39 @@
 
 **# Installations:**
 
+Created a git account and repository.Uploaded sample text file.
 
-![](C:\Users\BHAVYA\Desktop\ASE\lab1_23-08\Brackets)
+![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/Git.PNG?raw=true)
+
+Installed Git Desktop for clone and commit the code
+
+![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/Git_desktop.PNG?raw=true)
+
+
+Added ZenHub to Google extensions for Project Management
+
+![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/Zenhub_board.PNG?raw=true)
+
+
+Installed Brackets version 1.14 for Web Development
+
+![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/Brackets.PNG?raw=true)
+
+Created an account in Creately for designing UML diagrams
+
+![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/Creately.PNG?raw=true)
+
+Installed Node version 10.16.3 ,NPM version 6.9.0 and Ionic version 5.2.5
+
+![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/node_npm_ionic.PNG?raw=true)
+
+Installed Web Storm IDE Platform of version 2019.2
+
+![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/Webstorm.PNG?raw=true)
+
+
+
+
+
+
+
