@@ -1,8 +1,11 @@
 # Team Members:
 
 1. Bhavya Sri Sirasanagandla
+ * Class id:22 
+ *  Contribution: 50%
 2. Manideep Nadimpelli
-
+ * Class id:18
+ *  Contribution: 50%
 # Installations:
 
 ## Github
@@ -48,6 +51,7 @@ Installed Web Storm IDE Platform of version 2019.2
 ![](https://github.com/Sbhavyarao/ASE_lab1/blob/master/Webstorm.PNG?raw=true)
 
 
+Youtube video [link](https://youtu.be/uf6qncxCZqk)
 
 
 
